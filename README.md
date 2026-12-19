@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Native GitHub-Hosted Header Banner (Always loads cleanly) -->
+<!-- Native GitHub-Hosted Header Banner -->
 <img width="100%" src="./assets/header-banner.svg" alt="Sepehr Kayhan — Full-Stack Web Design, Desktop Apps, Game Localization & Networking" />
 
 <br/><br/>
@@ -13,7 +13,7 @@
 
 ---
 
-### 🚀 About Me
+## 🇬🇧 About Me
 
 Hi, I'm **Sepehr Kayhan** (`@separ32`) — a software developer & **full-stack web designer** building modern web platforms, PC game localization studios, business management systems, and practical desktop utilities.
 
@@ -21,8 +21,6 @@ Hi, I'm **Sepehr Kayhan** (`@separ32`) — a software developer & **full-stack w
 - 🎮 **Game Localization & AI Tooling:** Desktop studio for Persian PC game localization powered by **TypeScript, C#, Python, Unreal (`repak/retoc`), Unity (`UnityPy`), and Local LLMs**
 - 🛠 **Desktop & Networking Tools:** Lightweight, zero-bloat **C# / .NET** & **PowerShell** utilities for local network diagnostics, file/internet sharing, and system administration
 - ⚡ **Automation & Quality:** Automated deployments, backup pipelines, E2E testing (**Playwright / Vitest**), and **GitHub Actions CI/CD**
-
----
 
 ### 🌐 Private & Commercial Projects
 
@@ -68,8 +66,6 @@ Hi, I'm **Sepehr Kayhan** (`@separ32`) — a software developer & **full-stack w
   </tr>
 </table>
 
----
-
 ### 🌟 Featured Open-Source Projects
 
 <table>
@@ -102,6 +98,30 @@ Hi, I'm **Sepehr Kayhan** (`@separ32`) — a software developer & **full-stack w
     </td>
   </tr>
 </table>
+
+---
+
+<div dir="rtl">
+
+## 🇮🇷 درباره من
+
+سلام! من **سپهر کیهان** (`@separ32`) هستم — برنامه‌نویس و **طراح وب‌سایت فول‌استک** که روی ساخت پلتفرم‌های وب مدرن، استودیوهای فارسی‌سازی بازی‌های کامپیوتری، سامانه‌های مدیریت ساختمان و ابزارهای کاربردی دسکتاپ و شبکه کار می‌کنم.
+
+- 🌐 **طراحی وب‌سایت و توسعه فول‌استک:** پیاده‌سازی وب‌سایت‌ها و وب‌اپلیکیشن‌های واکنش‌گرا و سئوشده با **TypeScript، React، Vite، PHP، Node.js، HTML5/CSS3 و Cloudflare Workers**
+- 🎮 **فارسی‌سازی بازی و ابزارهای هوش مصنوعی:** توسعه استودیو دسکتاپ فارسی‌سازی بازی‌های PC با **TypeScript، C#، Python، ابزارهای Unreal/Unity و مدل‌های زبانی محلی (Local LLMs)**
+- 🛠 **ابزارهای دسکتاپ و شبکه:** تولید نرم‌افزارهای سبک و تک‌فایل با **C# / .NET** و **PowerShell** برای عیب‌یابی خودکار شبکه محلی، اشتراک فایل/اینترنت و مدیریت سیستم
+- ⚡ **اتوماسیون و کیفیت:** استقرار خودکار، بکاپ‌گیری، تست‌های سرتاسری (**Playwright / Vitest**) و **GitHub Actions CI/CD**
+
+### 🌐 پروژه‌های تجاری و اختصاصی (Private)
+- **✈️ چمدون ویزا (Chamedoon Visa):** پلتفرم جامع وب خدمات ویزا و سفر با پنل کاربری، API اختصاصی، Cloudflare Workers برای سئو و پروکسی، بکاپ خودکار و تست E2E (`TypeScript`, `React`, `PHP`, `Python`, `Cloudflare`)
+- **🎮 استودیو فارسی‌سازی بازی (FarsiGameStudio):** نرم‌افزار دسکتاپ فارسی‌سازی بازی‌های PC با پشتیبانی از Unreal Engine (`repak/retoc`)، Unity (`UnityPy`) و ترجمه با مدل‌های زبانی محلی (`TypeScript`, `C#`, `Python`, `PowerShell`)
+- **🏢 مارلین ۱۰ (Marlin 10):** وب‌اپلیکیشن مدرن مدیریت ساختمان و امور واحدها با رابط کاربری ساده و یکپارچه (`Full-Stack Web App`, `UI/UX`)
+
+### 🌟 پروژه‌های متن‌باز
+- **🔗 [Net32 — دستیار هوشمند شبکه محلی](https://github.com/separ32/Net32):** عیب‌یابی و رفع خودکار مشکلات شبکه محلی (لن+لن، لن+وایرلس، وایرلس+وایرلس)، جفت‌سازی و فیکس خودکار بین سیستم‌ها، مدیریت سرویس‌ها، اشتراک فایل و اینترنت (ICS/Hotspot)، ترمینال زنده و آپدیت خودکار.
+- **🗑 [ForceDelete Assistant — حذف اجباری پوشه‌های Access Denied](https://github.com/separ32/Access-is-denied-Folder-Remover):** رفع خطای Access Denied، گرفتن مالکیت NTFS و حذف اجباری ۵ مرحله‌ای فایل‌ها و پوشه‌های قفل‌شده با منوی کلیک راست، تحلیلگر ایمنی مسیر و آپدیت خودکار.
+
+</div>
 
 ---
 
