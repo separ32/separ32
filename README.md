@@ -1,14 +1,9 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:4f46e5,100:1e1b4b&height=210&section=header&text=Sepehr%20Kayhan&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Design%20%E2%80%A2%20Desktop%20Apps%20%E2%80%A2%20Game%20Localization%20%26%20Networking&descAlignY=62&descSize=17&animation=fadeIn" alt="Sepehr Kayhan Banner" />
+<!-- Native GitHub-Hosted Header Banner (Always loads cleanly) -->
+<img width="100%" src="./assets/header-banner.svg" alt="Sepehr Kayhan — Full-Stack Web Design, Desktop Apps, Game Localization & Networking" />
 
-<!-- Animated Typing Subtitle -->
-<a href="https://github.com/separ32">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=740&lines=Full-Stack+Web+Design+%26+Modern+Web+Applications;PC+Game+Localization+Tools+%26+Local+LLM+Pipelines;Desktop+Utilities%2C+Networking+%26+Automation" alt="Typing SVG" />
-</a>
-
-<br/>
+<br/><br/>
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-separ32-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/separ32)
 [![Followers](https://img.shields.io/github/followers/separ32?style=for-the-badge&color=4f46e5&labelColor=0f172a)](https://github.com/separ32?tab=followers)
@@ -133,17 +128,8 @@ Hi, I'm **Sepehr Kayhan** (`@separ32`) — a software developer & **full-stack w
 
 </div>
 
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=separ32&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=10b981&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=separ32&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
-</div>
-
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4f46e5,100:0ea5e9&height=100&section=footer" alt="Footer Wave" />
+  <img width="100%" src="./assets/footer-banner.svg" alt="Footer Banner" />
 </div>
